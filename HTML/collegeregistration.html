@@ -1,0 +1,80 @@
+<!--
+Build a College Registration Form containing:
+
+Full Name
+Email
+Mobile Number
+Date of Birth
+Gender (Radio Button)
+Hobbies (Checkboxes)
+Branch (Dropdown)
+Address (Textarea)
+Password
+Confirm Password
+Submit Button
+Reset Button-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Registration</title>
+</head>
+<body>
+    <form >
+        <fieldset>
+        <legend>Form Details</legend>
+        <label for="Username">Full Name</label>
+        <input type="text"  placeholder="ex--Anuj Tiwari" required/>
+        <br><br>
+        <label for="Email">Email</label>
+        <input type="email" placeholder="ex--anuj@gmail.com" required/>
+        <br><br>
+        <label for="tel">Mobile Number</label>
+        <input type="tel" placeholder ="8109338600" required>
+        <br><br>
+        <label for="DOB">Date of Birth</label>
+        <input type="date">
+        <br><br>
+        <label for="gender">Define Gender  </label>
+        <input type="radio" name = "gender">
+        <label for="gender">Male</label>
+        <input type="radio" name = "gender">
+        <label for="gender">Female</label>
+        <input type="radio" name = "gender">
+        <label for="gender">Other</label>
+        <br><br>
+        <label for="hobbies">Hobbies</label>
+        <input type="checkbox">
+        <label for="hobbies">Gym</label>
+        <input type="checkbox">
+        <label for="hobbies">Football</label>
+        <input type="checkbox">
+        <label for="hobbies">Gaming</label>
+        <br><br>
+        <label for="Branch">Choose Branch</label>
+        <select name="Branch" id="branch">
+            <option value="computer science">computer science</option>
+            <option value="mechanical">Mechanical</option>
+            <option value="Electrical">Electrical </option>
+            <option value="diploma">Diploma</option>
+        </select>
+        <br><br>
+        <textarea name = "address" rows="2" cols = "20"></textarea>
+        <br>
+        <label for="Address">Current Address</label>
+        <br><br>
+        <label for="password">Password</label>
+        <input type="Password" >
+        <br><br>
+        <label for="Confirm password">Confirm Password</label>
+        <input type="password">
+        <br><br>
+        <button type = "submit">Submit</button>
+        <button type = "reset">reset button</button>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
